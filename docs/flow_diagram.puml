@@ -1,0 +1,35 @@
+@startuml
+start
+:Initialize system;
+fork
+  :Generate customer orders;
+  repeat
+    :Wait random interval (500-1000ms);
+    :Create new order;
+    :Add to FIFO queue;
+  repeat while (running)
+fork again
+  :Start pizza service;
+  repeat
+    :Wait processing time (700-1200ms);
+    :Process LIFO stack;
+    :Check queue for pizza orders;
+  repeat while (running)
+fork again
+  :Start coffee service;
+  repeat
+    :Wait processing time (700-1200ms);
+    :Process LIFO stack;
+    :Check queue for coffee orders;
+  repeat while (running)
+fork again
+  :Start ice cream service;
+  repeat
+    :Wait processing time (700-1200ms);
+    :Process LIFO stack;
+    :Check queue for ice cream orders;
+  repeat while (running)
+end fork
+:Run for 60 seconds;
+stop
+@enduml

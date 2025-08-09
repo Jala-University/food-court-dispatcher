@@ -1,0 +1,43 @@
+@startuml
+package "university.jala.foodcourt" {
+  class Order {
+    - customerId: String
+    - orderType: OrderType
+    + getCustomerId()
+    + getOrderType()
+  }
+
+  enum OrderType {
+    PIZZA
+    COFFEE
+    ICE_CREAM
+  }
+
+  class CustomerService {
+    - orderQueue: BlockingQueue<Order>
+    - running: boolean
+    + run()
+    + stop()
+  }
+
+  class FoodService {
+    - serviceType: OrderType
+    - orderQueue: BlockingQueue<Order>
+    - orderStack: Deque<Order>
+    - running: boolean
+    + run()
+    + stop()
+  }
+
+  class Main {
+    + main(args: String[])
+  }
+
+  OrderType --> Order
+  CustomerService --> Order : generates
+  FoodService --> Order : processes
+  CustomerService --> BlockingQueue
+  FoodService --> BlockingQueue
+  FoodService --> Deque
+}
+@enduml
