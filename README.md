@@ -57,7 +57,7 @@ Covered scenarios:
 ![Class Diagram](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/Jala-University/food-court-dispatcher/main/docs/class_diagram.puml)
 
 ### Flow Diagram (docs/flow_diagram.puml)
-![Sequence Diagram](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/Jala-University/food-court-dispatcher/main/diagrams/flow_diagram.puml)
+![Sequence Diagram](https://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/Jala-University/food-court-dispatcher/main/docs/flow_diagram.puml)
 
 This implementation:
 - Uses JDK 24 features
